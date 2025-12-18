@@ -1,0 +1,457 @@
+@font-face {
+    font-family: 'Roboto';
+    src: url('font/Roboto/Roboto-VariableFont_wdth\,wght.ttf');
+    font-weight: 400;
+    font-style: normal;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+}
+/*
+.back {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    z-index: -1;
+}
+*/
+
+.back {
+    width: 100%;
+    height: 100vh;
+    background-attachment: fixed;
+    z-index: -1;
+    position: fixed;
+}
+
+header {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+nav {
+    display: flex;
+    background-color: black;
+    width: 80px;
+    height: 80px;
+    border-radius: 50px;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+nav > a {
+    text-decoration: none;
+    color: white;
+    font-size: 30px;
+}
+
+.info {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 180px;
+    margin-top: 40px;
+}
+
+.info > a {
+    text-decoration: none;
+    color: black;
+    font-size: 40px;
+}
+
+.info > a:hover {
+    color: orangered;
+    transition: 0.4s;
+}
+
+.arrow {
+    display: flex;
+    height: 720px;
+    align-items: center;
+}
+
+svg {
+    width: 60px;
+    height: 60px;
+    font-weight: bold;
+    color: black;
+}
+
+section {
+    background-color: white;
+    display: flex;
+    justify-content: center;
+}
+
+h2 {
+    text-align: center;
+    padding: 20px;
+    font-size: 70px;
+}
+
+.art {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.pimg {
+    width: 500px;
+    height: 300px;
+}
+
+.about {
+    width: 100%;
+    background-color: white;
+    height: 1000px;
+}
+
+.about1 {
+    width: 100%;
+    background-color: white;
+    
+}
+
+.black_white_img {
+    width: 100%;
+    margin-top: 120px;
+}
+
+.black_white_img1 {
+    width: 100%;
+}
+
+.lorem {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+h3 {
+    font-size: 70px;
+    margin-bottom: 5px;
+}
+
+.lorem > p {
+    font-size: 18px;
+}
+
+.form {
+    height: 1450px;
+    width: 100%;
+    background-color: white;
+}
+
+.form > img {
+    width: 100%;
+    height: auto;
+}
+
+.contact {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.contact h4 {
+    font-size: 70px;
+    font-weight: bold;
+    margin-bottom: 40px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    width: 700px;
+}
+  
+input, textarea {
+    margin-bottom: 7px;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid black;
+    outline: none;
+}
+  
+textarea {
+    height: 120px;
+    resize: none;
+}
+
+textarea:hover {
+    outline: 1.4px solid black;
+}
+
+input:hover {
+    outline: 1.4px solid black;
+}
+
+button {
+    width: 200px;
+    align-self: flex-end;
+    padding: 10px 20px;
+    background-color: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+  
+button:hover {
+    background-color: #333;
+}
+
+.social {
+    display: flex;
+    margin-left: -450px;
+    gap: 20px;
+}
+
+.social a {
+    text-decoration: none;
+    color: black;
+}
+
+footer {
+    padding: 2px;
+    width: 100%;
+    background-color: orangered;
+}
+
+footer p {
+    margin-left: 600px;
+    color: white;
+}
+
+footer a {
+    color: white;
+}
+
+@media screen and (max-width: 768px) {
+    .back {
+        width: auto;
+    }
+
+    nav {
+        width: 60px;
+        height: 60px;
+        margin-top: 15px;
+    }
+
+    nav > a {
+        font-size: 24px;
+    }
+
+    .info {
+        display: none;
+    }
+
+    .info > a {
+        font-size: 28px;
+    }
+
+    .arrow {
+        height: 200px;
+    }
+
+    svg {
+        width: 40px;
+        height: 40px;
+    }
+
+    h2 {
+        font-size: 40px;
+        margin-left: 0;
+        text-align: center;
+    }
+
+    .container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .pimg {
+        width: 100%;
+        height: auto;
+    }
+    .about {
+        height: auto;
+    }
+
+    .black_white_img {
+        width: 100%;
+        height: auto;
+        margin-top: 40px;
+    }
+
+    h3 {
+        font-size: 40px;
+    }
+
+    .lorem > p {
+        font-size: 16px;
+        padding: 0 15px;
+    }
+
+    .form {
+        height: auto;
+    }
+
+    .contact h4 {
+        font-size: 40px;
+        margin-bottom: 20px;
+    }
+
+    form {
+        width: 95%;
+    }
+
+    input, textarea {
+        font-size: 14px;
+        padding: 8px;
+    }
+
+    textarea {
+        height: 100px;
+    }
+
+    button {
+        width: 150px;
+        font-size: 14px;
+    }
+
+    .social {
+        margin-left: 0;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .social img {
+        width: 25px;
+        height: auto;
+    }
+
+    footer p {
+        margin-left: 0;
+        font-size: 14px;
+        text-align: center;
+        padding: 10px;
+    }
+}
+
+.vert {
+    object-fit: cover;
+    display: block;
+    height: 100vh;
+}
+
+.main_about {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.about1 {
+    font-size: 70px;
+    text-align: center;
+}
+
+.about_us {
+    width: 600px;
+    display: flex;
+    flex-direction: column;
+}
+
+.about_text {
+    text-align: center;
+}
+
+.about_images {
+    width: 350px;
+}
+.about_projects {
+    display: flex;
+    width: 500px;
+    align-items: center;
+    flex-direction: column;
+}
+
+h6 {
+    margin-bottom: 7px;
+}
+
+@media (max-width: 768px) {
+    .main_about {
+        flex-direction: column;
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .vert {
+        width: 100%;
+        height: auto;
+        max-height: 60vh;
+        object-fit: cover;
+    }
+
+    .about_us {
+        width: 90%;
+    }
+
+    .about1 {
+        font-size: 45px;
+    }
+
+    .about_projects {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center !important;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .project123 {
+        width: 100%;
+        text-align: center;
+    }
+
+    .about_images {
+        width: 90%;
+        max-width: 300px;
+        display: block;
+        margin: 0 auto;
+    }
+}
+
+.map {
+    max-width: 1000px;
+    width: 95%;
+    margin: 30px auto 50px auto;
+    height: 450px;
+}
+.map iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
